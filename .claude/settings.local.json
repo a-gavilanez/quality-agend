@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(curl -s -w \"\\\\nHTTP_STATUS:%{http_code}\\\\n\" http://localhost:8080/api/v1/medicos)",
+      "Bash(date -v+1d +%Y-%m-%d)",
+      "Bash(date -v+10d +%Y-%m-%d)",
+      "Bash(curl -s -w '\\\\nHTTP_STATUS:%{http_code}\\\\n' 'http://localhost:8080/api/v1/medicos/550e8400-e29b-41d4-a716-446655440001/disponibilidad?fechaDesde=__CMDSUB_OUTPUT__&fechaHasta=__TRACKED_VAR__')",
+      "Bash(curl *)",
+      "Bash(taskkill //F //IM java.exe)",
+      "Bash(find .claude -iname \"*report*\")",
+      "Bash(find . -maxdepth 4 -iname \"*generate-report*\")",
+      "Bash(find ~/.claude/skills -iname \"*report*\")",
+      "Skill(artifact-design)",
+      "Artifact",
+      "Bash(mkdir -p \"/c/Users/DSF-TICS-02/Desktop/taller-03/citasalud-service/quality-output\")",
+      "Bash(cp \"C:\\\\Users\\\\DSF-TI~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-DSF-TICS-02-Desktop-quality-agent-master\\\\20111d78-a970-4994-b2b4-1c739a4016e1\\\\scratchpad\\\\citasalud-verification-report.html\" \"/c/Users/DSF-TICS-02/Desktop/taller-03/citasalud-service/quality-output/report.html\")",
+      "Bash(python3 -c \"import json; json.load\\(open\\(r'/c/Users/DSF-TICS-02/Desktop/taller-03/citasalud-service/quality-output/verification.json', encoding='utf-8'\\)\\); print\\('valid json'\\)\")",
+      "Bash(python -c \"import json; json.load\\(open\\(r'/c/Users/DSF-TICS-02/Desktop/taller-03/citasalud-service/quality-output/verification.json', encoding='utf-8'\\)\\); print\\('valid json'\\)\")",
+      "Bash(node *)",
+      "Bash(xxd src/test/resources/features/franja_no_disponible.feature)",
+      "Bash(NOTIFICATION_PROVIDER=mock ./gradlew.bat bootRun --args='--notification.provider=mock')",
+      "Bash(echo \"started pid $!\")",
+      "Bash(break)",
+      "Bash(date -v+2d +%Y-%m-%d)",
+      "Bash(tasklist //FI \"IMAGENAME eq java.exe\")",
+      "Bash(taskkill *)"
+    ]
+  }
+}
